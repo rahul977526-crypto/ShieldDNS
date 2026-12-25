@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShieldDNS</string>
+    <string name="vpn_notification_channel">ShieldDNS Protection</string>
+    <string name="vpn_notification_title">ShieldDNS Active</string>
+    <string name="vpn_notification_pause">Pause</string>
+    <string name="vpn_notification_stop">Stop</string>
+</resources>
